@@ -206,7 +206,7 @@ fdp/data/repos/main/lrdb/          ← canonical source for GeoJSON files
 lrdb/scripts/sync_data.sh          ← copies from fdp into public/assets/
 ```
 
-The fdga-chain API also reads the LRDB GeoJSON directly via `LRDB_DATA_PATH`
+The gerrychain API also reads the LRDB GeoJSON directly via `LRDB_DATA_PATH`
 in its `.env`.  After migration, both will read from `fdp/data/repos/main/lrdb/`.
 
 ---
@@ -216,6 +216,6 @@ in its `.env`.  After migration, both will read from `fdp/data/repos/main/lrdb/`
 | Project | Integration |
 |---|---|
 | **fdp** | Canonical source for GeoJSON data files |
-| **fdga-chain** | Reads LRDB GeoJSON for jurisdiction lookup endpoint |
+| **gerrychain** | Reads LRDB GeoJSON for jurisdiction lookup endpoint |
 | **fdex** | Independent; no runtime integration |
-| **map-compare** | Independent; no runtime integration |
+| **mcompare** | Independent; no runtime integration |
